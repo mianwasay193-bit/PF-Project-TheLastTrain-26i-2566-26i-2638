@@ -1,5 +1,5 @@
-//Name: Abdul Wasay
-//Roll No: i262566
+//Name: Ayyan Shehzad
+//Roll No: i262638
 //Project: The Last Train
 // Door lock mechanics, lifts, and cabinet verification without structures
 #include "switches.h"

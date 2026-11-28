@@ -23,9 +23,9 @@ int clampInt(int val, int minVal, int maxVal)
     
 bool stringEquals(const char* a, const char* b)
 {
-    int i;
+    int i = 0;
     //Validation
-    if (a == nullptr || b == nullptr) //a is a pointer to the the letters in whatever is passed, The thing passed is the address of the string.
+    if (a == nullptr || b == nullptr)
     {
         return false; // Will return false if either string is null
     }
@@ -37,7 +37,7 @@ bool stringEquals(const char* a, const char* b)
         }
         i++;
     }
-    return true; // Will return true if strings are equal
+    return a[i] == b[i]; // Equal only if both strings ended together
 }
 
 void trimWhitespace(char* str)
@@ -88,3 +88,8 @@ void printHeader(const char* title)
     cout << "======================" << endl;
 }
 
+//Clears the terminal screen.
+void clearScreen()
+{
+    cout << "\033[2J\033[H"; //ANSI escape codes to clear the screen and move the cursor to the top-left corner]]"
+}
