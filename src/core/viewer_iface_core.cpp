@@ -1,6 +1,6 @@
 // Terminal UI and dashboard rendering using primitive parameters
-//Name: Abdul Wasay
-//Roll No: i262566
+//Name: Ayyan Shehzad
+//Roll No: i262638
 //Project: The Last Train
 #include "viewer_iface.h"
 #include "util.h"
