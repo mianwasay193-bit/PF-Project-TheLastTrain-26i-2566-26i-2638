@@ -83,9 +83,9 @@ void printHeader(const char* title)
     {
         return; // Will return if title is null
     }
-    cout << "======================" << endl;
+    cout << "================================================" << endl;
     cout <<" " << title << endl;
-    cout << "======================" << endl;
+    cout << "================================================" << endl;
 }
 
 //Clears the terminal screen.

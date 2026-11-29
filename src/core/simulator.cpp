@@ -121,13 +121,13 @@ return true;
 static void printHelp()
 {
 printHeader("COMMANDS");
-cout << " move F<floor>-R<room> e.g. move F1-R2" << endl;
-cout << " inspect search the room (finds clue digits)" << endl;
-cout << " collect <symbol> e.g. collect <" << endl;
-cout << " use <symbol> e.g. use %" << endl;
-cout << " unlock <code> open the cabinet" << endl;
-cout << " look / map / goals show room, building, objectives" << endl;
-cout << " save / load / quit save, resume, save and leave" << endl;
+cout << " move F<floor>-R<room>     e.g. move F1-R2" << endl;
+	cout << " inspect                   search the room (finds clue digits)" << endl;
+	cout << " collect <symbol>          e.g. collect <" << endl;
+	cout << " use <symbol>              e.g. use %" << endl;
+	cout << " unlock <code>             open the cabinet" << endl;
+	cout << " look / map / goals        show room, building, objectives" << endl;
+	cout << " save / load / quit        save, resume, save and leave" << endl;
 }
 
 //---------------- command handlers ----------------
